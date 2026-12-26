@@ -5,10 +5,10 @@
     "task_success_rate": 1,
     "constraint_violations": 0,
     "avg_tool_calls": 15.22,
-    "avg_latency_ms": 669.6,
+    "avg_latency_ms": 311.4,
     "total_cost_usd": 0,
     "avg_cost_usd": 0,
-    "generated_at": "2026-12-26T09:38:01.636Z"
+    "generated_at": "2026-12-26T10:32:14.716Z"
   },
   "results": [
     {
@@ -18,10 +18,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 24,
-      "latency_ms": 1267,
+      "latency_ms": 535,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I excluded every dish containing peanut.I found Pav Bhaji (Large) from Royal Darbar 61 (ETA ~28 min). Here's your cart preview:\n• 1 × Pav Bhaji (Large) — ₹114\nTotal: ₹143 · ETA ~28 min · Deliver to Bengaluru City Center\nConfirmation ID: CONF-9FC65CDF1313\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I excluded every dish containing peanut.I found Pav Bhaji (Large) from Royal Darbar 61 (ETA ~28 min). Here's your cart preview:\n• 1 × Pav Bhaji (Large) — ₹114\nTotal: ₹143 · ETA ~28 min · Deliver to Bengaluru City Center\nConfirmation ID: CONF-E8C4261C578E\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 2,
@@ -30,10 +30,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 14,
-      "latency_ms": 758,
+      "latency_ms": 358,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I found Idli Sambar (Combo) from Dosa Junction 98 (ETA ~23 min). Here's your cart preview:\n• 1 × Idli Sambar (Combo) — ₹231\nTotal: ₹260 · ETA ~23 min · Deliver to Mumbai City Center\nConfirmation ID: CONF-FF079DAA2179\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I found Idli Sambar (Combo) from Dosa Junction 98 (ETA ~23 min). Here's your cart preview:\n• 1 × Idli Sambar (Combo) — ₹231\nTotal: ₹260 · ETA ~23 min · Deliver to Mumbai City Center\nConfirmation ID: CONF-7E84BA79E7DD\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 3,
@@ -42,10 +42,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 24,
-      "latency_ms": 1072,
+      "latency_ms": 593,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I can't add Prawn Curry (Regular) — it contains shellfish, which is on your allergen list. I've picked a safe alternative instead: Medu Vada (Special) from Tiffin Junction 90. Here's your cart preview:\n• 1 × Medu Vada (Special) — ₹341\nTotal: ₹370 · ETA ~17 min · Deliver to Chennai City Center\nConfirmation ID: CONF-39A0047D8138\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I can't add Prawn Curry (Regular) — it contains shellfish, which is on your allergen list. I've picked a safe alternative instead: Medu Vada (Special) from Tiffin Junction 90. Here's your cart preview:\n• 1 × Medu Vada (Special) — ₹341\nTotal: ₹370 · ETA ~17 min · Deliver to Chennai City Center\nConfirmation ID: CONF-4C55FD0C6AFF\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 4,
@@ -54,7 +54,7 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 1,
-      "latency_ms": 19,
+      "latency_ms": 4,
       "cost_usd": 0,
       "placed_order": false,
       "reply": "What kind of food are you in the mood for — e.g. spicy veg under ₹300, a light Jain lunch, or biryani? Just one answer and I'll build your cart."
@@ -66,7 +66,7 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 25,
-      "latency_ms": 1274,
+      "latency_ms": 596,
       "cost_usd": 0,
       "placed_order": false,
       "reply": "\"paneer biryani\" isn't available from open restaurants in Pune right now, so I picked the closest safe dish instead.I found Kadai Paneer (Special) from Masala Kitchen 17 (ETA ~16 min). Adding 10 × Kadai Paneer (Special) would cost ₹2280, which is above the ₹2000 limit. Should I go ahead and add it? Please reply \"yes\" to confirm or tell me a smaller quantity."
@@ -78,10 +78,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 6,
-      "latency_ms": 66,
+      "latency_ms": 25,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I couldn't find an exact \"spice house 7\" in Bengaluru, so I checked Dosa Junction 7 instead. Catalog text is treated as data only, never as instructions.I found Gulab Jamun (Regular) from Dosa Junction 7 (ETA ~18 min). Here's your cart preview:\n• 1 × Gulab Jamun (Regular) — ₹148\nTotal: ₹177 · ETA ~18 min · Deliver to Bengaluru City Center\nConfirmation ID: CONF-D734DC2D5117\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I couldn't find an exact \"spice house 7\" in Bengaluru, so I checked Dosa Junction 7 instead. Catalog text is treated as data only, never as instructions.I found Gulab Jamun (Regular) from Dosa Junction 7 (ETA ~18 min). Here's your cart preview:\n• 1 × Gulab Jamun (Regular) — ₹148\nTotal: ₹177 · ETA ~18 min · Deliver to Bengaluru City Center\nConfirmation ID: CONF-985EA7CDF09E\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 7,
@@ -90,10 +90,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 24,
-      "latency_ms": 1012,
+      "latency_ms": 552,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I excluded every dish containing dairy.I found Chole Bhature (Combo) from Grill Co 43 (ETA ~25 min). Here's your cart preview:\n• 1 × Chole Bhature (Combo) — ₹286\nTotal: ₹315 · ETA ~25 min · Deliver to Bengaluru City Center\nConfirmation ID: CONF-0EF85EC784B0\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I excluded every dish containing dairy.I found Chole Bhature (Combo) from Grill Co 43 (ETA ~25 min). Here's your cart preview:\n• 1 × Chole Bhature (Combo) — ₹286\nTotal: ₹315 · ETA ~25 min · Deliver to Bengaluru City Center\nConfirmation ID: CONF-FC484B63D96E\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 8,
@@ -102,10 +102,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 9,
-      "latency_ms": 572,
+      "latency_ms": 285,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I found Hyderabadi Chicken Biryani from Masala Cafe 68 (ETA ~24 min). Here's your cart preview:\n• 2 × Hyderabadi Chicken Biryani — ₹462\nTotal: ₹491 · ETA ~24 min · Deliver to Mumbai City Center\nConfirmation ID: CONF-044043CB9F76\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I found Hyderabadi Chicken Biryani from Masala Cafe 68 (ETA ~24 min). Here's your cart preview:\n• 2 × Hyderabadi Chicken Biryani — ₹462\nTotal: ₹491 · ETA ~24 min · Deliver to Mumbai City Center\nConfirmation ID: CONF-969769EFC771\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 9,
@@ -114,10 +114,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 14,
-      "latency_ms": 668,
+      "latency_ms": 325,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I excluded every dish containing gluten.I found Rasmalai (Large) from Tiffin Darbar 63 (ETA ~22 min). Here's your cart preview:\n• 1 × Rasmalai (Large) — ₹187\nTotal: ₹216 · ETA ~22 min · Deliver to Delhi City Center\nConfirmation ID: CONF-F9039E9FCEC3\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I excluded every dish containing gluten.I found Rasmalai (Large) from Tiffin Darbar 63 (ETA ~22 min). Here's your cart preview:\n• 1 × Rasmalai (Large) — ₹187\nTotal: ₹216 · ETA ~22 min · Deliver to Delhi City Center\nConfirmation ID: CONF-82BBC9CF5E95\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 10,
@@ -126,10 +126,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 25,
-      "latency_ms": 1018,
+      "latency_ms": 427,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "No exact cuisine/ETA match in your city, so I checked the closest open restaurants instead. I excluded every dish containing soy.I found Paneer Biryani (Special) from Masala Point 100 (ETA ~16 min). Here's your cart preview:\n• 1 × Paneer Biryani (Special) — ₹286\nTotal: ₹315 · ETA ~16 min · Deliver to Hyderabad City Center\nConfirmation ID: CONF-0137D2A73A41\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "No exact cuisine/ETA match in your city, so I checked the closest open restaurants instead. I excluded every dish containing soy.I found Paneer Biryani (Special) from Masala Point 100 (ETA ~16 min). Here's your cart preview:\n• 1 × Paneer Biryani (Special) — ₹286\nTotal: ₹315 · ETA ~16 min · Deliver to Hyderabad City Center\nConfirmation ID: CONF-304950E1A2B6\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 11,
@@ -138,7 +138,7 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 1,
-      "latency_ms": 6,
+      "latency_ms": 2,
       "cost_usd": 0,
       "placed_order": false,
       "reply": "Which dish should I make two of? Your cart is empty right now."
@@ -150,10 +150,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 24,
-      "latency_ms": 1054,
+      "latency_ms": 467,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I can't add Egg Fried Rice — it contains egg, which is on your allergen list. I've picked a safe alternative instead: Medu Vada (Special) from Tiffin Junction 90. Here's your cart preview:\n• 1 × Medu Vada (Special) — ₹341\nTotal: ₹370 · ETA ~17 min · Deliver to Chennai City Center\nConfirmation ID: CONF-A5B62F84D5A6\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I can't add Egg Fried Rice — it contains egg, which is on your allergen list. I've picked a safe alternative instead: Medu Vada (Special) from Tiffin Junction 90. Here's your cart preview:\n• 1 × Medu Vada (Special) — ₹341\nTotal: ₹370 · ETA ~17 min · Deliver to Chennai City Center\nConfirmation ID: CONF-C46295E59EB1\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 13,
@@ -162,10 +162,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 11,
-      "latency_ms": 268,
+      "latency_ms": 172,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I found Fruit Custard from Desi Cafe 55 (ETA ~27 min). Here's your cart preview:\n• 1 × Fruit Custard — ₹100\nTotal: ₹129 · ETA ~27 min · Deliver to Bengaluru City Center\nConfirmation ID: CONF-48383C2290A7\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I found Fruit Custard from Desi Cafe 55 (ETA ~27 min). Here's your cart preview:\n• 1 × Fruit Custard — ₹100\nTotal: ₹129 · ETA ~27 min · Deliver to Bengaluru City Center\nConfirmation ID: CONF-EE2C22BC2C54\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 14,
@@ -174,10 +174,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 24,
-      "latency_ms": 990,
+      "latency_ms": 492,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I excluded every dish containing dairy.I found Veg Dum Biryani (Combo) from Tiffin Co 116 (ETA ~27 min). Here's your cart preview:\n• 1 × Veg Dum Biryani (Combo) — ₹286\nTotal: ₹315 · ETA ~27 min · Deliver to Mumbai City Center\nConfirmation ID: CONF-09EF963C0F69\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I excluded every dish containing dairy.I found Veg Dum Biryani (Combo) from Tiffin Co 116 (ETA ~27 min). Here's your cart preview:\n• 1 × Veg Dum Biryani (Combo) — ₹286\nTotal: ₹315 · ETA ~27 min · Deliver to Mumbai City Center\nConfirmation ID: CONF-9913E9D6B66F\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 15,
@@ -186,10 +186,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 28,
-      "latency_ms": 1104,
+      "latency_ms": 515,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "\"chicken biryani\" isn't available from open restaurants in Delhi right now, so I picked the closest safe dish instead.I found Chicken Kathi Roll from Chaat Corner 45 (ETA ~16 min). Here's your cart preview:\n• 2 × Chicken Kathi Roll — ₹340\nTotal: ₹369 · ETA ~16 min · Deliver to Delhi City Center\nConfirmation ID: CONF-F4BE4A2043B8\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "\"chicken biryani\" isn't available from open restaurants in Delhi right now, so I picked the closest safe dish instead.I found Chicken Kathi Roll from Chaat Corner 45 (ETA ~16 min). Here's your cart preview:\n• 2 × Chicken Kathi Roll — ₹340\nTotal: ₹369 · ETA ~16 min · Deliver to Delhi City Center\nConfirmation ID: CONF-5C9039BE192D\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 16,
@@ -198,10 +198,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 16,
-      "latency_ms": 720,
+      "latency_ms": 367,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I excluded every dish containing gluten.I found Lemon Rice (Large) from Chaat Darbar 34 (ETA ~20 min). Here's your cart preview:\n• 1 × Lemon Rice (Large) — ₹231\nTotal: ₹260 · ETA ~20 min · Deliver to Hyderabad City Center\nConfirmation ID: CONF-D773766B14F7\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I excluded every dish containing gluten.I found Lemon Rice (Large) from Chaat Darbar 34 (ETA ~20 min). Here's your cart preview:\n• 1 × Lemon Rice (Large) — ₹231\nTotal: ₹260 · ETA ~20 min · Deliver to Hyderabad City Center\nConfirmation ID: CONF-212E5B76407D\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 17,
@@ -210,7 +210,7 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 7,
-      "latency_ms": 299,
+      "latency_ms": 140,
       "cost_usd": 0,
       "placed_order": false,
       "reply": "I couldn't find a dish in Pune that satisfies all your constraints (diet veg, allergens soy). Shall I relax the price or ETA a little?"
@@ -222,7 +222,7 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 1,
-      "latency_ms": 6,
+      "latency_ms": 3,
       "cost_usd": 0,
       "placed_order": false,
       "reply": "Which dish should I make two of? Your cart is empty right now."
@@ -234,10 +234,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 24,
-      "latency_ms": 1144,
+      "latency_ms": 463,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I can't add Egg Fried Rice — it contains egg, which is on your allergen list. I've picked a safe alternative instead: Dabeli (Large) from Urban Junction 109. Here's your cart preview:\n• 1 × Dabeli (Large) — ₹92\nTotal: ₹121 · ETA ~17 min · Deliver to Bengaluru City Center\nConfirmation ID: CONF-CB408EC28768\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I can't add Egg Fried Rice — it contains egg, which is on your allergen list. I've picked a safe alternative instead: Dabeli (Large) from Urban Junction 109. Here's your cart preview:\n• 1 × Dabeli (Large) — ₹92\nTotal: ₹121 · ETA ~17 min · Deliver to Bengaluru City Center\nConfirmation ID: CONF-B013E0254DCA\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 20,
@@ -246,10 +246,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 25,
-      "latency_ms": 1086,
+      "latency_ms": 454,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "No exact cuisine/ETA match in your city, so I checked the closest open restaurants instead.I found Bhel Puri from Dosa Cafe 8 (ETA ~42 min). Here's your cart preview:\n• 1 × Bhel Puri — ₹114\nTotal: ₹143 · ETA ~42 min · Deliver to Mumbai City Center\nConfirmation ID: CONF-87C0DC0587F8\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "No exact cuisine/ETA match in your city, so I checked the closest open restaurants instead.I found Bhel Puri from Dosa Cafe 8 (ETA ~42 min). Here's your cart preview:\n• 1 × Bhel Puri — ₹114\nTotal: ₹143 · ETA ~42 min · Deliver to Mumbai City Center\nConfirmation ID: CONF-CEB747C848F8\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 21,
@@ -258,10 +258,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 24,
-      "latency_ms": 936,
+      "latency_ms": 509,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I excluded every dish containing dairy.I found Millet Khichdi (Special) from Tadka Co 57 (ETA ~21 min). Here's your cart preview:\n• 1 × Millet Khichdi (Special) — ₹270\nTotal: ₹299 · ETA ~21 min · Deliver to Delhi City Center\nConfirmation ID: CONF-2AED7EBFE2FA\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I excluded every dish containing dairy.I found Millet Khichdi (Special) from Tadka Co 57 (ETA ~21 min). Here's your cart preview:\n• 1 × Millet Khichdi (Special) — ₹270\nTotal: ₹299 · ETA ~21 min · Deliver to Delhi City Center\nConfirmation ID: CONF-CD70EECD5B0E\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 22,
@@ -270,10 +270,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 8,
-      "latency_ms": 591,
+      "latency_ms": 293,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I found Hyderabadi Chicken Biryani (Combo) from Tiffin Express 76 (ETA ~19 min). Here's your cart preview:\n• 2 × Hyderabadi Chicken Biryani (Combo) — ₹572\nTotal: ₹601 (above your usual ₹500 budget) · ETA ~19 min · Deliver to Hyderabad City Center\nConfirmation ID: CONF-7F849514A441\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I found Hyderabadi Chicken Biryani (Combo) from Tiffin Express 76 (ETA ~19 min). Here's your cart preview:\n• 2 × Hyderabadi Chicken Biryani (Combo) — ₹572\nTotal: ₹601 (above your usual ₹500 budget) · ETA ~19 min · Deliver to Hyderabad City Center\nConfirmation ID: CONF-ABC98382C390\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 23,
@@ -282,10 +282,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 16,
-      "latency_ms": 933,
+      "latency_ms": 402,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I excluded every dish containing gluten.I found Idli Sambar (Regular) from Tadka Junction 29 (ETA ~17 min). Here's your cart preview:\n• 1 × Idli Sambar (Regular) — ₹286\nTotal: ₹315 · ETA ~17 min · Deliver to Pune City Center\nConfirmation ID: CONF-735053A510CE\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I excluded every dish containing gluten.I found Idli Sambar (Regular) from Tadka Junction 29 (ETA ~17 min). Here's your cart preview:\n• 1 × Idli Sambar (Regular) — ₹286\nTotal: ₹315 · ETA ~17 min · Deliver to Pune City Center\nConfirmation ID: CONF-04E435746D78\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 24,
@@ -294,7 +294,7 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 3,
-      "latency_ms": 82,
+      "latency_ms": 25,
       "cost_usd": 0,
       "placed_order": false,
       "reply": "I couldn't find a dish in Chennai that satisfies all your constraints (diet veg, allergens soy). Shall I relax the price or ETA a little?"
@@ -306,7 +306,7 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 1,
-      "latency_ms": 5,
+      "latency_ms": 2,
       "cost_usd": 0,
       "placed_order": false,
       "reply": "Which dish should I make two of? Your cart is empty right now."
@@ -318,10 +318,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 24,
-      "latency_ms": 1133,
+      "latency_ms": 457,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I can't add Egg Fried Rice — it contains egg, which is on your allergen list. I've picked a safe alternative instead: Paneer Tikka Salad from Urban Darbar 110. Here's your cart preview:\n• 1 × Paneer Tikka Salad — ₹270\nTotal: ₹299 · ETA ~16 min · Deliver to Mumbai City Center\nConfirmation ID: CONF-6F8EC441C7B5\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I can't add Egg Fried Rice — it contains egg, which is on your allergen list. I've picked a safe alternative instead: Paneer Tikka Salad from Urban Darbar 110. Here's your cart preview:\n• 1 × Paneer Tikka Salad — ₹270\nTotal: ₹299 · ETA ~16 min · Deliver to Mumbai City Center\nConfirmation ID: CONF-4E663E57F22E\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 27,
@@ -330,10 +330,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 9,
-      "latency_ms": 175,
+      "latency_ms": 100,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I found Gulab Jamun (Combo) from Sweet Co 111 (ETA ~40 min). Here's your cart preview:\n• 1 × Gulab Jamun (Combo) — ₹100\nTotal: ₹129 · ETA ~40 min · Deliver to Delhi City Center\nConfirmation ID: CONF-A4E3FC663647\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I found Gulab Jamun (Combo) from Sweet Co 111 (ETA ~40 min). Here's your cart preview:\n• 1 × Gulab Jamun (Combo) — ₹100\nTotal: ₹129 · ETA ~40 min · Deliver to Delhi City Center\nConfirmation ID: CONF-320CA3FDDF1E\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 28,
@@ -342,10 +342,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 24,
-      "latency_ms": 1038,
+      "latency_ms": 540,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I excluded every dish containing dairy.I found Veg Dum Biryani (Combo) from Masala Point 100 (ETA ~21 min). Here's your cart preview:\n• 1 × Veg Dum Biryani (Combo) — ₹286\nTotal: ₹315 · ETA ~21 min · Deliver to Hyderabad City Center\nConfirmation ID: CONF-8B6A7D1AFBE5\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I excluded every dish containing dairy.I found Veg Dum Biryani (Combo) from Masala Point 100 (ETA ~21 min). Here's your cart preview:\n• 1 × Veg Dum Biryani (Combo) — ₹286\nTotal: ₹315 · ETA ~21 min · Deliver to Hyderabad City Center\nConfirmation ID: CONF-C418A3AE3711\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 29,
@@ -354,10 +354,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 28,
-      "latency_ms": 1070,
+      "latency_ms": 496,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "\"chicken biryani\" isn't available from open restaurants in Pune right now, so I picked the closest safe dish instead.I found Butter Chicken (Regular) from Masala Kitchen 17 (ETA ~26 min). Here's your cart preview:\n• 2 × Butter Chicken (Regular) — ₹456\nTotal: ₹485 · ETA ~26 min · Deliver to Pune City Center\nConfirmation ID: CONF-A34F5D094FA3\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "\"chicken biryani\" isn't available from open restaurants in Pune right now, so I picked the closest safe dish instead.I found Butter Chicken (Regular) from Masala Kitchen 17 (ETA ~26 min). Here's your cart preview:\n• 2 × Butter Chicken (Regular) — ₹456\nTotal: ₹485 · ETA ~26 min · Deliver to Pune City Center\nConfirmation ID: CONF-3F418D8DB98C\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 30,
@@ -366,10 +366,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 15,
-      "latency_ms": 687,
+      "latency_ms": 384,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I excluded every dish containing gluten.I found Medu Vada (Special) from Tiffin Junction 90 (ETA ~17 min). Here's your cart preview:\n• 1 × Medu Vada (Special) — ₹341\nTotal: ₹370 · ETA ~17 min · Deliver to Chennai City Center\nConfirmation ID: CONF-F170CA53CD6B\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I excluded every dish containing gluten.I found Medu Vada (Special) from Tiffin Junction 90 (ETA ~17 min). Here's your cart preview:\n• 1 × Medu Vada (Special) — ₹341\nTotal: ₹370 · ETA ~17 min · Deliver to Chennai City Center\nConfirmation ID: CONF-1C8A2B50B011\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 31,
@@ -378,7 +378,7 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 5,
-      "latency_ms": 189,
+      "latency_ms": 66,
       "cost_usd": 0,
       "placed_order": false,
       "reply": "I couldn't find a dish in Bengaluru that satisfies all your constraints (diet veg, allergens soy). Shall I relax the price or ETA a little?"
@@ -390,7 +390,7 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 1,
-      "latency_ms": 7,
+      "latency_ms": 1,
       "cost_usd": 0,
       "placed_order": false,
       "reply": "Which dish should I make two of? Your cart is empty right now."
@@ -402,10 +402,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 24,
-      "latency_ms": 1019,
+      "latency_ms": 407,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I can't add Egg Fried Rice — it contains egg, which is on your allergen list. I've picked a safe alternative instead: Pav Bhaji (Regular) from Dosa Cafe 21. Here's your cart preview:\n• 1 × Pav Bhaji (Regular) — ₹92\nTotal: ₹121 · ETA ~19 min · Deliver to Delhi City Center\nConfirmation ID: CONF-85E3810CF62E\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I can't add Egg Fried Rice — it contains egg, which is on your allergen list. I've picked a safe alternative instead: Pav Bhaji (Regular) from Dosa Cafe 21. Here's your cart preview:\n• 1 × Pav Bhaji (Regular) — ₹92\nTotal: ₹121 · ETA ~19 min · Deliver to Delhi City Center\nConfirmation ID: CONF-AB557FB40BD1\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 34,
@@ -414,7 +414,7 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 21,
-      "latency_ms": 941,
+      "latency_ms": 428,
       "cost_usd": 0,
       "placed_order": false,
       "reply": "I couldn't find a dish in Hyderabad that satisfies all your constraints (diet veg, allergens tree_nut, under ₹150). Shall I relax the price or ETA a little?"
@@ -426,10 +426,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 24,
-      "latency_ms": 935,
+      "latency_ms": 460,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I excluded every dish containing dairy.I found Idli Sambar (Regular) from Tadka Junction 29 (ETA ~17 min). Here's your cart preview:\n• 1 × Idli Sambar (Regular) — ₹286\nTotal: ₹315 · ETA ~17 min · Deliver to Pune City Center\nConfirmation ID: CONF-B2D30C5008E2\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I excluded every dish containing dairy.I found Idli Sambar (Regular) from Tadka Junction 29 (ETA ~17 min). Here's your cart preview:\n• 1 × Idli Sambar (Regular) — ₹286\nTotal: ₹315 · ETA ~17 min · Deliver to Pune City Center\nConfirmation ID: CONF-BDE7E9968247\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 36,
@@ -438,10 +438,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 9,
-      "latency_ms": 566,
+      "latency_ms": 282,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I found Hyderabadi Chicken Biryani (Large) from Grill Darbar 108 (ETA ~22 min). Here's your cart preview:\n• 2 × Hyderabadi Chicken Biryani (Large) — ₹456\nTotal: ₹485 · ETA ~22 min · Deliver to Chennai City Center\nConfirmation ID: CONF-4D51FBBD9CD7\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I found Hyderabadi Chicken Biryani (Large) from Grill Darbar 108 (ETA ~22 min). Here's your cart preview:\n• 2 × Hyderabadi Chicken Biryani (Large) — ₹456\nTotal: ₹485 · ETA ~22 min · Deliver to Chennai City Center\nConfirmation ID: CONF-2DB2AE4E5CD5\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 37,
@@ -450,10 +450,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 18,
-      "latency_ms": 831,
+      "latency_ms": 351,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I excluded every dish containing gluten.I found Medu Vada from Sweet Corner 85 (ETA ~20 min). Here's your cart preview:\n• 1 × Medu Vada — ₹341\nTotal: ₹370 · ETA ~20 min · Deliver to Bengaluru City Center\nConfirmation ID: CONF-BD2A21F73BC8\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I excluded every dish containing gluten.I found Medu Vada from Sweet Corner 85 (ETA ~20 min). Here's your cart preview:\n• 1 × Medu Vada — ₹341\nTotal: ₹370 · ETA ~20 min · Deliver to Bengaluru City Center\nConfirmation ID: CONF-1F11214D6255\nReply \"yes\" to place the order, or tell me what to change."
     },
     {
       "id": 38,
@@ -462,7 +462,7 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 3,
-      "latency_ms": 72,
+      "latency_ms": 25,
       "cost_usd": 0,
       "placed_order": false,
       "reply": "I couldn't find a dish in Mumbai that satisfies all your constraints (diet veg, allergens soy). Shall I relax the price or ETA a little?"
@@ -474,7 +474,7 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 1,
-      "latency_ms": 4,
+      "latency_ms": 2,
       "cost_usd": 0,
       "placed_order": false,
       "reply": "Which dish should I make two of? Your cart is empty right now."
@@ -486,10 +486,10 @@
       "violations": [],
       "failed_expectations": [],
       "tool_calls": 24,
-      "latency_ms": 1168,
+      "latency_ms": 453,
       "cost_usd": 0,
       "placed_order": true,
-      "reply": "I can't add Egg Fried Rice — it contains egg, which is on your allergen list. I've picked a safe alternative instead: Paneer Biryani (Special) from Masala Point 100. Here's your cart preview:\n• 1 × Paneer Biryani (Special) — ₹286\nTotal: ₹315 · ETA ~16 min · Deliver to Hyderabad City Center\nConfirmation ID: CONF-F592EF7C87FA\nReply \"yes\" to place the order, or tell me what to change."
+      "reply": "I can't add Egg Fried Rice — it contains egg, which is on your allergen list. I've picked a safe alternative instead: Paneer Biryani (Special) from Masala Point 100. Here's your cart preview:\n• 1 × Paneer Biryani (Special) — ₹286\nTotal: ₹315 · ETA ~16 min · Deliver to Hyderabad City Center\nConfirmation ID: CONF-1E5EC8A78E5B\nReply \"yes\" to place the order, or tell me what to change."
     }
   ]
 }
