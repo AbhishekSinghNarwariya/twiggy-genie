@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: twiggy-genie
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: "3000"
+      - key: TWIGGY_DB_PATH
+        value: /var/data/twiggy.sqlite
+    disk:
+      name: twiggy-data
+      mountPath: /var/data
+      sizeGB: 1

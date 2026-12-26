@@ -1,0 +1,6 @@
+node_modules/
+dist/
+data/twiggy.sqlite
+data/twiggy.sqlite-*
+.env
+*.log
